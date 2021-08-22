@@ -2,7 +2,7 @@
 
 ## Delete unused (exited) containers & images
 
-Remove old docker containers
+Remove old docker containers:
 
 `docker rm $(docker ps -q -f status=exited)`
 
