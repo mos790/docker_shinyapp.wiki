@@ -1,4 +1,4 @@
-# Create a new branch 
+# Branch -- `git branch`   
 
 ## Creation
 
