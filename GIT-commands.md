@@ -60,3 +60,20 @@ Alternatively, you can do a rebase:
 
 `git fetch`
 `git rebase origin/master`
+
+## Switch/change branch
+
+Switch branch using git switch
+A quick way of switching branch on Git is to use the “git switch” command and specify the name of the branch you want to switch to.
+
+If the destination branch does not exist, you have to specify the “-c” option (for “create branch“), otherwise you will get an error message when switching to that branch.
+
+`git switch <existing_branch>`
+
+`git switch -c <non_existing_branch>`
+
+Or another alternative:
+
+Now that you made sure that your branch exists, you can switch from the master branch to the “feature” branch by executing the “git checkout” command.
+
+`git checkout feature`
