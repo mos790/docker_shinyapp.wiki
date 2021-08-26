@@ -11,3 +11,29 @@ In Git 1.7.0 and later, you can checkout (create) a new branch:
 Then push with the -u (short for --set-upstream) option:
 
 `git push -u origin <branch>`
+
+## Rename a branch 
+
+If you want to rename a branch while pointed to any branch, do:
+
+`git branch -m <oldname> <newname>`
+
+If you want to rename the current branch, you can do:
+
+`git branch -m <newname>`
+
+If you want to push the local branch and reset the upstream branch:
+
+`git push origin -u <newname>`
+
+And finally if you want to Delete the remote branch:
+
+`git push origin --delete <oldname>`
+
+A way to remember this is -m is for "move" (or mv), which is how you rename files. Adding an alias could also help. To do so, run the following:
+
+`git config --global alias.rename 'branch -m'`
+
+If you are on Windows or another case-insensitive filesystem, and there are only capitalization changes in the name, you need to use -M, otherwise, git will throw branch already exists error:
+
+`git branch -M <newname>`
