@@ -1,4 +1,4 @@
-# Commands
+# Delete containers & images
 
 ## Delete unused (exited) containers & images
 
