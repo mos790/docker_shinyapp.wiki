@@ -37,3 +37,26 @@ A way to remember this is -m is for "move" (or mv), which is how you rename file
 If you are on Windows or another case-insensitive filesystem, and there are only capitalization changes in the name, you need to use -M, otherwise, git will throw branch already exists error:
 
 `git branch -M <newname>`
+
+## Update git branches from master
+
+You have two options:
+
+The first is a merge, but this creates an extra commit for the merge.
+
+Checkout each branch:
+
+`git checkout b1`
+
+Then merge:
+
+`git merge origin/master`
+
+Then push:
+
+`git push origin b1`
+
+Alternatively, you can do a rebase:
+
+`git fetch`
+`git rebase origin/master`
