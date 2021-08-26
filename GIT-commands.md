@@ -77,3 +77,11 @@ Or another alternative:
 Now that you made sure that your branch exists, you can switch from the master branch to the “feature” branch by executing the “git checkout” command.
 
 `git checkout feature`
+
+## Push all branches in one time
+
+The simplest way is to do:
+
+`git push --all origin`
+
+This will push tags and branches.
