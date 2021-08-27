@@ -1,4 +1,4 @@
-## Find name of linux distribution
+# Find name of linux distribution
 
 Method 1. Use `/etc/*-release file to display Linux distro version`
 
