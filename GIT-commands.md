@@ -1,18 +1,18 @@
-# Branch -- `git branch`   
+## Branch -- `git branch`   
 
-## Creation
+### Creation
 
 In Git 1.7.0 and later, you can checkout (create) a new branch:
 
 `git checkout -b <branch>` or `git branch <branch>`
 
-## Push the created branch to remote
+### Push the created branch to remote
 
 Then push with the -u (short for --set-upstream) option:
 
 `git push -u origin <branch>`
 
-## Rename a branch 
+### Rename a branch 
 
 If you want to rename a branch while pointed to any branch, do:
 
