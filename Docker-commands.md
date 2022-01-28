@@ -1,6 +1,6 @@
-# Delete containers & images
+## Delete containers & images
 
-## Delete unused (exited) containers & images
+### Delete unused (exited) containers & images
 
 Remove old docker containers:
 
