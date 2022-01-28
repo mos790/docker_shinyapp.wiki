@@ -1,10 +1,10 @@
-# Find name of linux distribution
+## Find name of linux distribution
 
 Method 1. Use `/etc/*-release file to display Linux distro version`
 
 Method 2. Use `lsb_release` command To find out Linux distribution name and version
 
-# Check available space for sessions & get some information about 
+## Check available space for sessions & get some information about disc space
 
 The `df` command stands for "disk-free," and shows available and used disk space on the Linux system.
 
