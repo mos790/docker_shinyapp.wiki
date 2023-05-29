@@ -11,3 +11,9 @@ Remove old docker containers:
 And for images:
 
 `docker rmi $(docker images -q -f "dangling=true")`
+
+### Use volume in docker run
+
+Example:
+
+`docker run -p 3851:3838 -v /Stats_Publiques/dataspace/extraction_client_app/datas:/root/extraction_client_app/datas -v /Stats_Publiques/dataspace/extraction_client_app/inputs:/root/extraction_client_app/inputs -v /Stats_Publiques/dataspace/extraction_client_app/outputs:/root/extraction_client_app/outputs mos/extraction_client_app:0.0.1`
